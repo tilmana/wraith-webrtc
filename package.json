@@ -1,0 +1,12 @@
+{
+  "name": "@wraith/module-webrtc",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "WebRTC IP leak — extracts real local and public IPs via STUN, bypassing VPN/proxy",
+  "main": "index.jsx",
+  "dependencies": {
+    "@framework/ui": "workspace:*",
+    "react": "^18.3.1"
+  }
+}
