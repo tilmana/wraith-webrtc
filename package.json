@@ -3,7 +3,14 @@
   "version": "1.0.0",
   "type": "module",
   "private": true,
-  "description": "WebRTC IP leak — extracts real local and public IPs via STUN, bypassing VPN/proxy",
+  "license": "MIT",
+  "author": "tilmana",
+  "description": "WebRTC IP leak \u2014 extracts real local and public IPs via STUN, bypassing VPN/proxy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tilmana/wraith",
+    "directory": "modules/wraith-webrtc"
+  },
   "main": "index.jsx",
   "dependencies": {
     "@framework/ui": "workspace:*",
